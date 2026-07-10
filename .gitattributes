@@ -1,0 +1,4 @@
+*.c linguist-language=C
+*.h linguist-language=C
+*.md linguist-detectable=false
+*.txt linguist-detectable=false
